@@ -1,4 +1,11 @@
-### Crosscompile for Raspberry Pi
+## Crosscompile for Raspberry Pi
 * follow https://github.com/RSATom/RaspberryPi/wiki/Cross-Compile
 * before make `sysroot` run on Raspberry:  
 `sudo apt update && sudo apt install libprotobuf-dev libcurl4-openssl-dev libssl1.0-dev libspdlog-dev libgstrtspserver-1.0-dev libglib2.0-dev`
+
+## Run on Raspberry Pi
+### Server
+* `...`
+
+### DeviceBox
+* `...`
